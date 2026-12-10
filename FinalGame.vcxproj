@@ -19,20 +19,36 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="src\Bullet.cc" />
+    <ClCompile Include="src\BulletSpawner.cc" />
+    <ClCompile Include="src\CollisionEventManager.cc" />
+    <ClCompile Include="src\EnemyPool.cc" />
+    <ClCompile Include="src\EventManager.cc" />
     <ClCompile Include="src\Components\position_component.cc" />
     <ClCompile Include="src\Components\render_component.cc" />
+    <ClCompile Include="src\Enemy.cc" />
+    <ClCompile Include="src\EnemySpawner.cc" />
     <ClCompile Include="src\Framework\component.cc" />
     <ClCompile Include="src\Framework\entity.cc" />
     <ClCompile Include="src\Levels\Level 1.cpp" />
     <ClCompile Include="src\Main.cpp" />
+    <ClCompile Include="src\Player.cc" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="src\Bullet.hh" />
+    <ClInclude Include="src\BulletSpawner.hh" />
+    <ClInclude Include="src\CollisionEventManager.hh" />
+    <ClInclude Include="src\EnemyPool.hh" />
+    <ClInclude Include="src\EventManager.hh" />
+    <ClInclude Include="src\Enemy.hh" />
+    <ClInclude Include="src\EnemySpawner.hh" />
     <ClInclude Include="src\Framework\event.hh" />
     <ClInclude Include="src\Components\position_component.hh" />
     <ClInclude Include="src\Components\render_component.hh" />
     <ClInclude Include="src\Framework\component.hh" />
     <ClInclude Include="src\Framework\entity.hh" />
     <ClInclude Include="src\Levels\Level 1.h" />
+    <ClInclude Include="src\Player.hh" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>16.0</VCProjectVersion>
